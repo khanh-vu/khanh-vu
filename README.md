@@ -24,5 +24,3 @@ That code belongs to the companies I built it for, so it is not here. These two 
 **Now:** Python, FastAPI, SQLAlchemy, LangGraph, Qdrant, PostgreSQL, Cloud Run
 
 **Before:** PHP (Symfony, Laravel), Kafka, RabbitMQ, Elasticsearch, Redis, AWS
-
-[claude-setup](https://github.com/khanh-vu/claude-setup) is the Claude Code setup I work with.
